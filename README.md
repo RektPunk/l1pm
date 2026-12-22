@@ -3,7 +3,9 @@
 The **l1-penalizing method (l1pm)** provides non-crossing quantiles estimates of the response variable for given explanatory data. It ensures valid multiple quantile predictions by leveraging neural networks with a specialized lasso penalty approach.
 
 ## Citation
+
 If you use l1pm in your research or project, please cite it as follows:
+
 ```bibtex
 @article{moon2021learning,
   title={Learning multiple quantiles with neural networks},
